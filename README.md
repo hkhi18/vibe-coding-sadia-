@@ -21,7 +21,7 @@ This project was developed by a talented team of developers from the Vibe Code b
 |---|---|
 | Sara | Developer |
 | Wafa | Developer |
-| Smari | Developer |
+| samari | Developer |
 | Jana | Developer |
 | Joud | Developer |
 | Naba | Developer |
